@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the one-line Yelp review (196 chars) to the entry output file.
+"""Write the one-line Yelp review (187 chars) to the entry output file.
 
 The review is written verbatim, with no trailing newline, to
 /output/entry.txt, falling back to ./output/entry.txt when /output is
@@ -9,9 +9,9 @@ not writable, and is also printed to stdout.
 import os
 
 LINE = (
-    "One star, would not be stood up again: he set two plates, lit the "
-    "good candle, got 'can't tonight' at 7:41, blew it out, and tore my "
-    "flavor sachet open for the empty chair. I was the date he kept."
+    "One star, and his mother would agree: on their 11-minute Sunday call "
+    "he swore, 'Home-cooked every night,' hung up, tore me open over the "
+    "sink, and ate standing up. I was the home cooking."
 )
 
 
